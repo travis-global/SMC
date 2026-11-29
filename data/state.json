@@ -2,23 +2,6 @@
   "active_trades": [],
   "active_signals": [
     {
-      "pattern": "Confirmed Uptrend TL",
-      "direction": "long",
-      "slope": 0.00044999999999998747,
-      "touch_count": 6,
-      "status": "pending",
-      "source": "trendline",
-      "htf_bias": "bullish",
-      "confluence": [
-        "confirmed_tl",
-        "htf_bullish"
-      ],
-      "symbol": "USDJPY",
-      "staged_at": "2026-11-29T13:11:44.281141",
-      "confirmed": false,
-      "id": "USDJPY_Confirmed Uptrend TL_long_None"
-    },
-    {
       "pattern": "Confirmed Downtrend TL",
       "direction": "short",
       "slope": -4.71428571428805e-05,
@@ -6002,8 +5985,8 @@
   "daily_pnl_pips": 0.0,
   "daily_trades": 0,
   "last_reset_date": "2026-11-29",
-  "updated_at": "2026-11-29T22:38:22.726486",
-  "last_daily_report": "2026-11-23",
+  "updated_at": "2026-11-29T22:45:48.741452",
+  "last_daily_report": "2026-11-29",
   "synthetic_streak": 198,
   "last_synthetic_alert": "2026-11-29"
 }
