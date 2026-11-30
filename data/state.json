@@ -1,24 +1,6 @@
 {
   "active_trades": [],
-  "active_signals": [
-    {
-      "pattern": "Confirmed Downtrend TL",
-      "direction": "short",
-      "slope": -4.71428571428805e-05,
-      "touch_count": 7,
-      "status": "pending",
-      "source": "trendline",
-      "htf_bias": "bearish",
-      "confluence": [
-        "confirmed_tl",
-        "htf_bearish"
-      ],
-      "symbol": "USDJPY",
-      "staged_at": "2026-11-29T22:38:12.564803",
-      "confirmed": false,
-      "id": "USDJPY_Confirmed Downtrend TL_short_None"
-    }
-  ],
+  "active_signals": [],
   "closed_today": [],
   "per_symbol": {
     "EURUSD": {
@@ -5951,7 +5933,7 @@
   "daily_pnl_pips": 0.0,
   "daily_trades": 0,
   "last_reset_date": "2026-11-30",
-  "updated_at": "2026-11-30T07:54:43.883396",
+  "updated_at": "2026-11-30T14:45:01.363676",
   "last_daily_report": "2026-11-29",
   "synthetic_streak": 199,
   "last_synthetic_alert": "2026-11-30"
