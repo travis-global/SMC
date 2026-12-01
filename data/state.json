@@ -1,58 +1,6 @@
 {
   "active_trades": [],
-  "active_signals": [
-    {
-      "pattern": "Confirmed Uptrend TL",
-      "direction": "long",
-      "slope": 0.00012714285714286535,
-      "touch_count": 3,
-      "status": "pending",
-      "source": "trendline",
-      "htf_bias": "bullish",
-      "confluence": [
-        "confirmed_tl",
-        "htf_bullish"
-      ],
-      "symbol": "GBPUSD",
-      "staged_at": "2026-12-01T15:50:20.943368",
-      "confirmed": false,
-      "id": "GBPUSD_Confirmed Uptrend TL_long_None"
-    },
-    {
-      "pattern": "Confirmed Downtrend TL",
-      "direction": "short",
-      "slope": -8.111111111112439e-05,
-      "touch_count": 3,
-      "status": "pending",
-      "source": "trendline",
-      "htf_bias": "bearish",
-      "confluence": [
-        "confirmed_tl",
-        "htf_bearish"
-      ],
-      "symbol": "USDJPY",
-      "staged_at": "2026-12-01T15:50:31.531462",
-      "confirmed": false,
-      "id": "USDJPY_Confirmed Downtrend TL_short_None"
-    },
-    {
-      "pattern": "Confirmed Downtrend TL",
-      "direction": "short",
-      "slope": -0.00021000000000000933,
-      "touch_count": 4,
-      "status": "pending",
-      "source": "trendline",
-      "htf_bias": "unknown",
-      "confluence": [
-        "confirmed_tl",
-        "htf_unknown"
-      ],
-      "symbol": "XAUUSD",
-      "staged_at": "2026-12-01T15:50:42.191416",
-      "confirmed": false,
-      "id": "XAUUSD_Confirmed Downtrend TL_short_None"
-    }
-  ],
+  "active_signals": [],
   "closed_today": [],
   "per_symbol": {
     "EURUSD": {
@@ -6226,8 +6174,8 @@
   "daily_pnl_pips": 0.0,
   "daily_trades": 0,
   "last_reset_date": "2026-12-01",
-  "updated_at": "2026-12-01T15:50:43.159408",
-  "last_daily_report": "2026-11-29",
+  "updated_at": "2026-12-01T23:48:45.722034",
+  "last_daily_report": "2026-12-01",
   "synthetic_streak": 201,
   "last_synthetic_alert": "2026-12-01"
 }
