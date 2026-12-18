@@ -919,3 +919,7 @@ timestamp,symbol,data_source,order_blocks,trendlines,confirmed_trendlines,signal
 2026-12-18T05:01:24.322904,GBPUSD,synthetic,41,1,0,0
 2026-12-18T05:01:34.473602,USDJPY,synthetic,53,2,0,0
 2026-12-18T05:01:44.593610,XAUUSD,synthetic,54,1,0,0
+2026-12-18T14:52:54.674950,EURUSD,synthetic,53,2,0,0
+2026-12-18T14:52:54.760113,GBPUSD,synthetic,51,1,0,0
+2026-12-18T14:52:54.857108,USDJPY,synthetic,51,2,0,0
+2026-12-18T14:52:54.948147,XAUUSD,synthetic,54,2,0,0
