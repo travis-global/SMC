@@ -1,24 +1,6 @@
 {
   "active_trades": [],
-  "active_signals": [
-    {
-      "pattern": "Confirmed Uptrend TL",
-      "direction": "long",
-      "slope": 0.000139999999999992,
-      "touch_count": 6,
-      "status": "pending",
-      "source": "trendline",
-      "htf_bias": "bullish",
-      "confluence": [
-        "confirmed_tl",
-        "htf_bullish"
-      ],
-      "symbol": "EURUSD",
-      "staged_at": "2026-12-27T20:31:20.622966",
-      "confirmed": false,
-      "id": "EURUSD_Confirmed Uptrend TL_long_None"
-    }
-  ],
+  "active_signals": [],
   "closed_today": [],
   "per_symbol": {
     "EURUSD": {
@@ -5816,8 +5798,8 @@
   "equity": 1000.0,
   "daily_pnl_pips": 0.0,
   "daily_trades": 0,
-  "last_reset_date": "2026-12-27",
-  "updated_at": "2026-12-27T23:46:31.163692",
+  "last_reset_date": "2026-12-28",
+  "updated_at": "2026-12-28T04:00:09.767334",
   "last_daily_report": "2026-12-27",
   "synthetic_streak": 262,
   "last_synthetic_alert": "2026-12-27"
