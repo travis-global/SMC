@@ -1099,3 +1099,7 @@ timestamp,symbol,data_source,order_blocks,trendlines,confirmed_trendlines,signal
 2027-01-01T22:05:38.658951,GBPUSD,synthetic,53,1,0,0
 2027-01-01T22:05:38.737840,USDJPY,synthetic,51,1,0,0
 2027-01-01T22:05:38.791360,XAUUSD,synthetic,47,2,1,0
+2027-01-02T05:51:15.125603,EURUSD,synthetic,57,1,1,0
+2027-01-02T05:51:15.289746,GBPUSD,synthetic,46,0,0,0
+2027-01-02T05:51:15.423954,USDJPY,synthetic,59,1,0,0
+2027-01-02T05:51:15.554825,XAUUSD,synthetic,47,2,0,0
